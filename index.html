@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Microblog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <button id="signOutBtn" hidden>Sign Out</button>
+      <button id="deleteUserBtn" hidden>Delete My Account</button>
+    </header>
+
+    <main>
+      <h1 id="pageTitle">Mini Microblog</h1>
+      <p id="messageBoard"></p>
+
+      <!-- Sign Up / Sign In Forms -->
+      <section id="authSection">
+        <h2>Sign Up</h2>
+        <form action="" id="signUpForm">
+          <input
+            type="text"
+            id="signUpUsername"
+            placeholder="Username"
+            required
+            minlength="3"
+          />
+          <input
+            type="password"
+            id="signUpPassword"
+            placeholder="Password"
+            required
+            minlength="6"
+          />
+          <button type="submit">Sign Up</button>
+        </form>
+
+        <h2>Sign In</h2>
+        <form action="" id="signInForm">
+          <input
+            type="text"
+            id="signInUsername"
+            placeholder="Username"
+            required
+            minlength="3"
+          />
+          <input
+            type="password"
+            id="signInPassword"
+            placeholder="Password"
+            required
+            minlength="6"
+          />
+          <button type="submit">Sign In</button>
+        </form>
+      </section>
+
+      <!-- Blogging Section -->
+      <section id="blogSection" hidden>
+        <h2>New Post</h2>
+        <form action="" id="newPostForm">
+          <input
+            type="text"
+            id="newPostContent"
+            placeholder="What's on your mind?"
+            required
+            maxlength="140"
+          />
+          <small id="charCount">0 / 140</small>
+          <button type="submit">Post</button>
+        </form>
+
+        <h2>Feed</h2>
+        <div id="feed"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
